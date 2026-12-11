@@ -1,0 +1,74 @@
+Status icon SVGs
+----------------
+Source:  https://github.com/chaos-xxl/zelda-hyrule-ui
+Files used (current `*kit` variants):
+  packages/core/assets/svg/horse-spur-normal.svg -> power-spur-kit.svg
+  packages/core/assets/svg/ability-stasis.svg -> lock-stasis-kit.svg
+  packages/core/assets/svg/map-quest-marker.svg -> notification-quest-kit.svg
+  packages/core/assets/svg/quest-marker.svg -> notification-read-kit.svg
+  packages/core/assets/svg/sheikah-symbol.svg -> launcher-sheikah-kit.svg
+  packages/core/assets/img/sheikah-bg-dark.png -> launcher-slate-bg.png
+  packages/core/assets/svg/illustration-slate.svg -> launcher-slate-art.svg
+  public/showcase/sheikah-eye.svg -> sheikah-eye-kit.svg
+  packages/core/assets/svg/title-ornament-left.svg -> title-ornament-left-kit.svg
+  packages/core/assets/svg/title-ornament-right.svg -> title-ornament-right-kit.svg
+  packages/core/assets/svg/text-divider-ornament.svg -> text-divider-kit.svg
+  packages/core/assets/svg/text-ornament-corner.svg -> slate-corner-kit.svg
+  packages/core/assets/svg/dialog-ornament-left.svg -> slate-edge-kit.svg
+  ability-camera.svg -> rune-camera-kit.svg
+  ability-cryonis.svg -> rune-cryonis-kit.svg
+  ability-cube-bomb.svg -> rune-cube-kit.svg
+  ability-magnesis.svg -> rune-magnesis-kit.svg
+  ability-stasis.svg -> rune-stasis-kit.svg
+  packages/core/assets/svg/sound-meter-high.svg
+    -> volume-high-kit.svg
+    -> volume-kit-00.svg ... volume-kit-100.svg (101 generated level icons)
+  packages/core/assets/svg/sound-meter-low.svg
+    -> volume-low-kit.svg / volume-muted-kit.svg
+  packages/core/assets/svg/sensor-icon.svg
+    -> network-on-kit.svg / network-off-kit.svg
+  packages/core/assets/svg/weather-clear.svg -> weather-clear-kit.svg
+  packages/core/assets/svg/weather-cloudy.svg -> weather-cloudy-kit.svg
+  packages/core/assets/svg/weather-rain.svg -> weather-rain-kit.svg
+  packages/core/assets/svg/weather-storm.svg -> weather-storm-kit.svg
+Earlier unused variants:
+  packages/core/assets/svg/effect-stamina-up.svg -> old power-stamina.svg
+  packages/core/assets/svg/quest-type-main-gold.svg -> old power.svg (triforce)
+  packages/core/assets/svg/loading-icon-shrine.svg -> old power.svg (slate-like)
+License: MIT (see source repository)
+
+Original visual design:
+  Hunter Paramore - "Zelda BOTW UI Kit"
+  https://www.figma.com/community/file/965825767811358609
+  Licensed CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+Yiga crest
+----------
+Source:  https://zeldawiki.wiki/wiki/File:BotW_Yiga_Crest.png
+Image:   https://cdn.wikimg.net/en/zeldawiki/images/c/c0/BotW_Yiga_Crest.png
+Files:   yiga.png / yiga-dark.png
+
+Modifications made here:
+  - Recolored kit assets to the exact design tokens used by the shell:
+    #3CD3FC Sheikah blue, #E2D146 yellow emphasis, #6FD49C green,
+    #948E7E warm gray, and #F15050 danger red.
+  - Recolored the four weather icons to Sheikah blue.
+  - Recolored the slate illustration and five rune icons to the shell tokens.
+  - Recolored the boot eye tile to the shell bg.
+  - Reused the kit corner bracket and side ornament as-is for the slate frame.
+  - Generated deco/ tinted copies of five kit svgs for the top bar shrine
+    filigree and corner marks, paths untouched, fills set to #c89d54,
+    #8c6d3f, #45caff, and #ff9e2c.
+  - Generated illustrations/ tinted copies of four kit illustration svgs for
+    faint panel watermarks, paths untouched, fills set to #c89d54 and
+    #45caff.
+  - Removed blur filters from notification quest markers so they stay crisp
+    at chip size.
+  - Generated 101 volume level icons by vertically scaling the kit's
+    sound-meter-high waveform from 5% to 100% amplitude. The original
+    path command sequence is preserved; only y coordinates are scaled.
+  - Recolored the Yiga crest to mint/navy while preserving its alpha mask.
+  - No artwork was hand-drawn.
+
+Zelda and Breath of the Wild are Nintendo trademarks. This is an
+unofficial fan-made desktop theme.

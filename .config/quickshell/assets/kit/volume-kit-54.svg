@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 63 52.7727" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Sound Meter" filter="url(#filter0_d_1819_35551)">
+<path d="M6.5 26.7078H9.90909L12.1818 31.5061L13.8864 22.5493L15.5909 30.5465L17.4384 20.6300L19 35.0248L20.7045 17.4311L22.4091 37.5840L24.6661 15.1919L26.3864 36.9442L28.5418 17.7510L30.3636 35.0248L32.0682 17.7510L33.7727 35.3448L35.5355 26.3737L37.1818 30.5465L38.9043 25.1084L40.5909 31.5061L42.3421 22.5493L44 34.0652L45.875 19.0306L47.4091 31.5061L49.0354 21.2698L50.8182 30.5465L51.9545 26.3737L54.2273 26.7078H56.5" stroke="#6FD49C" stroke-opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<filter id="filter0_d_1819_35551" x="0" y="-1.78814e-07" width="63" height="52.7727" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="3"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.768627 0 0 0 0 0.4 0 0 0 0 0.796078 0 0 0 0.75 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1819_35551"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1819_35551" result="shape"/>
+</filter>
+</defs>
+</svg>

@@ -1,0 +1,55 @@
+{
+    "workbench.editorAssociations": {
+        "*.copilotmd": "vscode.markdown.preview.editor",
+        "{git,gitlens,chat-editing-snapshot-text-model,copilot,git-graph,git-graph-3}:/**/*.qrc": "default",
+        "*.qrc": "qt-core.qrcEditor"
+    },
+    "qt-core.additionalQtPaths": [
+        {
+            "name": "Qt-5.15.19-linux-g++-x86_64_from_PATH",
+            "path": "/usr/bin/qtpaths"
+        }
+    ],
+    "workbench.colorCustomizations": {
+        "// slate overrides, base theme stays default dark": "",
+        "editor.background": "#24221E",
+        "editor.lineHighlightBackground": "#2B282380",
+        "sideBar.background": "#1E1C18",
+        "sideBarSectionHeader.background": "#2B2823",
+        "activityBar.background": "#1E1C18",
+        "activityBar.foreground": "#B8B3A8",
+        "activityBar.activeBorder": "#C89D54",
+        "activityBarBadge.background": "#C89D54",
+        "activityBarBadge.foreground": "#24221E",
+        "statusBar.background": "#8C6D3F",
+        "statusBar.foreground": "#24221E",
+        "statusBar.noFolderBackground": "#2B2823",
+        "statusBar.noFolderForeground": "#E9E1D1",
+        "titleBar.activeBackground": "#24221E",
+        "titleBar.inactiveBackground": "#1E1C18",
+        "panel.background": "#24221E",
+        "editorGroupHeader.tabsBackground": "#1E1C18",
+        "tab.activeBackground": "#C89D54",
+        "tab.activeForeground": "#24221E",
+        "tab.inactiveBackground": "#1E1C18",
+        "tab.inactiveForeground": "#B8B3A8",
+        "tab.hoverBackground": "#2B2823",
+        "terminal.background": "#24221E",
+        "terminal.ansiBlack": "#1E1C18",
+        "terminal.ansiRed": "#D65745",
+        "terminal.ansiGreen": "#6FA97E",
+        "terminal.ansiYellow": "#D8A94E",
+        "terminal.ansiBlue": "#527A7A",
+        "terminal.ansiMagenta": "#FF9E2C",
+        "terminal.ansiCyan": "#7FA98C",
+        "terminal.ansiWhite": "#E2DED3",
+        "terminal.ansiBrightBlack": "#948E7E",
+        "terminal.ansiBrightRed": "#F1705C",
+        "terminal.ansiBrightGreen": "#8FC79B",
+        "terminal.ansiBrightYellow": "#EFC978",
+        "terminal.ansiBrightBlue": "#74A3A3",
+        "terminal.ansiBrightMagenta": "#FFB257",
+        "terminal.ansiBrightCyan": "#9FC4AD",
+        "terminal.ansiBrightWhite": "#F2ECDC"
+    }
+}

@@ -1,0 +1,77 @@
+# sheikah slate btop theme. same pile as kitty.conf / quickshell
+# Theme.qml: stone bg, parchment text, bronze/gold accents, shrine
+# orange only where something is actually hot
+# colors are "#RRGGBB", empty mid/end on meters = single color there
+
+# main bg empty = terminal default, so kitty transparency/blur shows
+theme[main_bg]=""
+
+# main text color
+theme[main_fg]="#B8B3A8"
+
+# title color for boxes
+theme[title]="#E9E1D1"
+
+# highlight color for keyboard shortcuts
+theme[hi_fg]="#D8A94E"
+
+# Background color of selected items (bronze plate, like active tab)
+theme[selected_bg]="#C89D54"
+
+# Foreground color of selected items
+theme[selected_fg]="#24221E"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#6E685C"
+
+# Color of text on graphs, i.e uptime and network scaling
+theme[graph_text]="#948E7E"
+
+# Misc colors for processes box including mini cpu graphs etc
+theme[proc_misc]="#6FD49C"
+
+# box outlines, dim bronze like the slate groove
+theme[cpu_box]="#8C6D3F"
+theme[mem_box]="#8C6D3F"
+theme[net_box]="#8C6D3F"
+theme[proc_box]="#8C6D3F"
+
+# Box divider line and small boxes line color
+theme[div_line]="#4A4438"
+
+# Temperature graph colors: cool slate teal up to shrine orange hot
+theme[temp_start]="#527A7A"
+theme[temp_mid]="#D8A94E"
+theme[temp_end]="#FF9E2C"
+
+# CPU graph colors
+theme[cpu_start]="#6FA97E"
+theme[cpu_mid]="#D8A94E"
+theme[cpu_end]="#FF9E2C"
+
+# Mem/Disk meters
+theme[free_start]="#2B2823"
+theme[free_mid]=""
+theme[free_end]="#4A4438"
+
+theme[cached_start]="#527A7A"
+theme[cached_mid]=""
+theme[cached_end]="#74A3A3"
+
+theme[available_start]="#8C6D3F"
+theme[available_mid]=""
+theme[available_end]="#D8B36A"
+
+theme[used_start]="#D65745"
+theme[used_mid]=""
+theme[used_end]="#F1705C"
+
+# Download graph colors
+theme[download_start]="#527A7A"
+theme[download_mid]="#7FA98C"
+theme[download_end]="#9FC4AD"
+
+# Upload graph colors
+theme[upload_start]="#8C6D3F"
+theme[upload_mid]="#D8A94E"
+theme[upload_end]="#EFC978"

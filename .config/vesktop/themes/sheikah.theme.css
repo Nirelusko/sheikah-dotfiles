@@ -1,0 +1,79 @@
+/**
+ * @name Sheikah Slate
+ * @description stone/bronze/gold discord to match the slate shell.
+ * same pile as kitty.conf and quickshell Theme.qml, orange is only
+ * for mentions/unread danger like the shrine glow
+ * @author nirelusko
+ * @version 1.0.0
+*/
+
+:root {
+    --background-primary: #24221E;
+    --background-primary-alt: #22201C;
+    --background-secondary: #2B2823;
+    --background-secondary-alt: #2B2823;
+    --background-tertiary: #1E1C18;
+    --background-accent: #C89D54;
+    --background-floating: #2B2823;
+    --background-nested-floating: #24221E;
+    --background-message-hover: rgba(43, 40, 35, 0.6);
+    --background-mentioned: rgba(255, 158, 44, 0.14);
+    --background-mentioned-hover: rgba(255, 158, 44, 0.22);
+    --background-modifier-hover: rgba(200, 157, 84, 0.12);
+    --background-modifier-active: rgba(200, 157, 84, 0.22);
+    --background-modifier-selected: rgba(200, 157, 84, 0.28);
+    --background-modifier-accent: rgba(216, 179, 106, 0.4);
+
+    --text-normal: #E9E1D1;
+    --text-muted: #B8B3A8;
+    --text-link: #FF9E2C;
+    --header-primary: #E9E1D1;
+    --header-secondary: #B8B3A8;
+    --interactive-normal: #B8B3A8;
+    --interactive-hover: #E9E1D1;
+    --interactive-active: #D8B36A;
+    --interactive-muted: #6E685C;
+
+    --brand-experimental: #C89D54;
+    --brand-experimental-600: #C89D54;
+    --brand-experimental-700: #8C6D3F;
+    --brand-experimental-560: #D8A94E;
+    --brand-experimental-430: #EFC978;
+
+    --info-warning-background: rgba(255, 158, 44, 0.14);
+    --info-warning-text: #FF9E2C;
+    --info-positive-background: rgba(111, 212, 156, 0.12);
+    --info-positive-text: #6FD49C;
+    --info-danger-background: rgba(241, 80, 80, 0.14);
+    --info-danger-text: #F15050;
+
+    --status-positive: #6FA97E;
+    --status-warning: #FF9E2C;
+    --status-danger: #F15050;
+    --mention-foreground: #FF9E2C;
+    --mention-background: rgba(255, 158, 44, 0.18);
+}
+
+/* scrollbars as a bronze groove like the kitty one */
+::-webkit-scrollbar-thumb {
+    background-color: #8C6D3F !important;
+    border-radius: 6px !important;
+}
+::-webkit-scrollbar-track {
+    background-color: rgba(30, 28, 24, 0.6) !important;
+}
+
+/* selected channel = bronze plate, dark text, like the active tab */
+[class*="modeSelected"] [class*="link"] {
+    background-color: #C89D54 !important;
+    color: #24221E !important;
+}
+[class*="modeSelected"] [class*="link"] :is(svg, span) {
+    color: #24221E !important;
+}
+
+/* unread pill in shrine orange */
+[class*="unreadPill"] {
+    background-color: #FF9E2C !important;
+    color: #24221E !important;
+}

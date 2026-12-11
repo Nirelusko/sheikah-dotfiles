@@ -1,0 +1,4 @@
+# editor/backup leftovers from the original machine
+*.pre-*
+*~
+.DS_Store

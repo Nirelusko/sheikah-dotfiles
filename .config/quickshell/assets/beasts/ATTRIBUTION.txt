@@ -1,0 +1,18 @@
+Divine beast SVGs
+-----------------
+Source:  https://github.com/chaos-xxl/zelda-hyrule-ui
+Files:   packages/core/assets/svg/beast-{medoh,ruta,rudania,naboris}.svg
+License: MIT (see source repository)
+
+Original visual design:
+  Hunter Paramore - "Zelda BOTW UI Kit"
+  https://www.figma.com/community/file/965825767811358609
+  Licensed CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+Modifications made here:
+  - Replaced the original white/var fills with #B6E9D3 and #111A2E
+    to match the Quickshell bar theme.
+  - No path geometry was changed.
+
+Zelda and Breath of the Wild are Nintendo trademarks. This is an
+unofficial fan-made desktop theme.

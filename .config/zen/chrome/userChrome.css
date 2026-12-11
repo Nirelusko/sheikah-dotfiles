@@ -1,0 +1,64 @@
+/* sheikah slate zen chrome. stone toolbar, bronze active tab plate,
+   shrine orange only for the private browsing indicator. written
+   against the generic firefox tab selectors so zen updates that
+   reshuffle their sidebar ids dont break the whole sheet */
+
+:root {
+    --zen-primary-color: #24221E !important;
+    --zen-colors-primary: #24221E !important;
+    --zen-colors-secondary: #2B2823 !important;
+    --zen-colors-tertiary: #1E1C18 !important;
+    --zen-branding-bg: #1E1C18 !important;
+    --toolbar-bgcolor: #1E1C18 !important;
+    --toolbar-field-background-color: #2B2823 !important;
+    --toolbar-field-border-color: #4A4438 !important;
+    --toolbar-field-focus-border-color: #C89D54 !important;
+    --tab-selected-bgcolor: #C89D54 !important;
+    --tab-hover-background-color: #2B2823 !important;
+    --urlbar-box-bgcolor: #2B2823 !important;
+    --urlbar-box-active-bgcolor: #2B2823 !important;
+    --urlbar-box-hover-bgcolor: #38342C !important;
+    --urlbar-popup-url-color: #D8B36A !important;
+    --lwt-accent-color: #1E1C18 !important;
+    --lwt-text-color: #E9E1D1 !important;
+    --lwt-tab-text: #B8B3A8 !important;
+    --lwt-selected-tab-background-color: #C89D54 !important;
+    --lwt-hover-background-color: #2B2823 !important;
+    --lwt-active-background-color: #C89D54 !important;
+    --sidebar-background-color: #1E1C18 !important;
+    --sidebar-text-color: #B8B3A8 !important;
+    --sidebar-border-color: #4A4438 !important;
+}
+
+#TabsToolbar {
+    background-color: #1E1C18 !important;
+}
+
+/* active tab as the bronze plate, same treatment as kitty tabs */
+.tabbrowser-tab[selected="true"] .tab-background {
+    background-color: #C89D54 !important;
+}
+.tabbrowser-tab[selected="true"] .tab-label {
+    color: #24221E !important;
+    font-weight: 600;
+}
+.tabbrowser-tab:not([selected="true"]) .tab-label {
+    color: #B8B3A8 !important;
+}
+
+/* url bar sits in the slate screen inset */
+#urlbar-background {
+    background-color: #2B2823 !important;
+    border: 1px solid #4A4438 !important;
+    border-radius: 6px !important;
+}
+#urlbar[focused="true"] #urlbar-background {
+    border-color: #C89D54 !important;
+    box-shadow: 0 0 0 1px #C89D54 !important;
+}
+
+/* new tab button/hover states stay dim bronze, never full plate */
+.tabbrowser-tab .tab-closebutton:hover {
+    background-color: rgba(200, 157, 84, 0.3) !important;
+    color: #24221E !important;
+}
